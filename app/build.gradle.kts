@@ -76,6 +76,13 @@ dependencies {
     implementation(libs.androidx.camera.lifecycle)
     implementation(libs.androidx.camera.view)
 
+    // Retrofit & Networking
+    implementation(libs.retrofit)
+    implementation(libs.retrofit.converter.gson)
+    implementation(libs.okhttp)
+    implementation(libs.okhttp.logging)
+    implementation(libs.gson)
+
     // Maps
     implementation(libs.maps.compose)
     implementation(libs.play.services.maps)
@@ -93,6 +100,7 @@ dependencies {
     // Dependency Injection - Koin
     implementation(libs.koin.android)
     implementation(libs.koin.androidx.compose)
+    implementation(libs.generativeai)
 
     // Testing
     testImplementation(libs.junit)
