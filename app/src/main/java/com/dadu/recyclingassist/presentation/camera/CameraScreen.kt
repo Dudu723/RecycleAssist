@@ -29,6 +29,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import androidx.core.content.ContextCompat
+import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.navigation.NavController
 import com.dadu.recyclingassist.presentation.camera.DetectionState.*
 import com.dadu.recyclingassist.presentation.camera.components.RecyclingResultCard
@@ -36,7 +37,7 @@ import com.dadu.recyclingassist.presentation.camera.components.RecyclingResultCa
 @Composable
 fun CameraScreen(
     navController: NavController,
-    viewModel: CameraViewModel
+    viewModel: CameraViewModel = hiltViewModel()
 ) {
     val context = LocalContext.current
     val detectionState by viewModel.detectionState.collectAsState()

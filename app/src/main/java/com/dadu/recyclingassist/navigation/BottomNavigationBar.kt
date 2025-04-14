@@ -9,10 +9,10 @@ import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.navigation.NavController
 import androidx.navigation.compose.currentBackStackEntryAsState
-import com.dadu.recycleassist.R
+import com.dadu.recyclingassist.R
+import com.dadu.recyclingassist.domain.model.BottomNavItem
 
 @Composable
 fun BottomNavigationBar(navController: NavController) {
@@ -57,8 +57,4 @@ fun BottomNavigationBar(navController: NavController) {
     }
 }
 
-data class BottomNavItem(
-    val screen: Screen,
-    val icon: ImageVector,
-    val contentDescriptionResId: Int
-)
+

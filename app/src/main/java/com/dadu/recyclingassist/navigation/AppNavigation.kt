@@ -5,7 +5,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
-import androidx.lifecycle.viewmodel.compose.viewModel
+import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
@@ -13,13 +13,6 @@ import com.dadu.recyclingassist.presentation.camera.CameraScreen
 import com.dadu.recyclingassist.presentation.camera.CameraViewModel
 import com.dadu.recyclingassist.presentation.map.MapScreen
 import com.dadu.recyclingassist.presentation.profile.ProfileScreen
-
-sealed class Screen(val route: String) {
-    data object Camera : Screen("camera")
-    data object Map : Screen("map")
-    data object Profile : Screen("profile")
-
-}
 
 @Composable
 fun AppNavigation() {
@@ -38,7 +31,7 @@ fun AppNavigation() {
                 startDestination = Screen.Camera.route
             ) {
                 composable(Screen.Camera.route) {
-                    val viewModel = viewModel<CameraViewModel>()
+                    val viewModel = hiltViewModel<CameraViewModel>()
                     CameraScreen(navController = navController, viewModel = viewModel)
                 }
 
