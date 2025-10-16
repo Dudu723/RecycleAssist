@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "962214450383",
+    "project_id": "recyclingassist-b6771",
+    "storage_bucket": "recyclingassist-b6771.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:962214450383:android:488d4548f96af5fe8453ba",
+        "android_client_info": {
+          "package_name": "com.dadu.recyclingassist"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAPGqVUu4Q64yCMlrJOwLhDGjg5jmSClM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

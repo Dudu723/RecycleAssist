@@ -31,6 +31,7 @@ import androidx.compose.ui.unit.dp
 import androidx.core.content.ContextCompat
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.navigation.NavController
+import com.dadu.recyclingassist.navigation.Screen
 import com.dadu.recyclingassist.presentation.camera.DetectionState.*
 import com.dadu.recyclingassist.presentation.camera.components.RecyclingResultCard
 
@@ -91,7 +92,7 @@ fun CameraScreen(
                     RecyclingResultCard(
                         result = state.result,
                         onFindLocationsClick = {
-                            navController.navigate("map_screen")
+                            navController.navigate(Screen.Map.route)
                         },
                         onDismiss = {
                             viewModel.resetState()

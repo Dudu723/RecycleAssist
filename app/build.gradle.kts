@@ -3,6 +3,7 @@ plugins {
     alias(libs.plugins.kotlin.android)
     alias(libs.plugins.kotlin.kapt)
     alias(libs.plugins.hilt.android)
+    id("com.google.gms.google-services")
 }
 
 android {
@@ -113,5 +114,28 @@ dependencies {
     implementation(libs.hilt.android)
     kapt(libs.hilt.compiler)
     implementation(libs.hilt.navigation.compose)
+
+    implementation(libs.accompanist.permissions)
+
+    implementation(platform(libs.firebase.bom))
+
+    implementation(libs.onnxruntime.android)
+
+    // Firebase services
+    implementation(libs.firebase.firestore)
+    implementation(libs.firebase.analytics)
+
+    // Firebase Authentication
+    implementation("com.google.firebase:firebase-auth:22.3.0")
+    implementation("com.google.firebase:firebase-firestore:24.9.1")
+
+// Hilt Navigation Compose
+    implementation("androidx.hilt:hilt-navigation-compose:1.1.0")
+
+// Material Icons Extended
+    implementation("androidx.compose.material:material-icons-extended:1.5.4")
+
+// Coroutines Play Services
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-play-services:1.7.3")
 
 }

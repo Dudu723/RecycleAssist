@@ -5,7 +5,9 @@
 
     <uses-feature android:name="android.hardware.camera.any" />
     <uses-permission android:name="android.permission.CAMERA" />
-
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
 
     <application
         android:name="com.dadu.recyclingassist.RecyclingAssistApplication"
@@ -18,12 +20,17 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.RecyclingAssist"
         tools:targetApi="31">
+
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyAZ-J59vRFTctyevF3rff2m3jidMszOzXc"
+            tools:replace="android:value" />
+
         <activity
             android:name="com.dadu.recyclingassist.MainActivity"
             android:exported="true"
             android:label="@string/app_name"
-            android:theme="@style/Theme.RecyclingAssist"
-            tools:ignore="Instantiatable">
+            android:theme="@style/Theme.RecyclingAssist">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
 
